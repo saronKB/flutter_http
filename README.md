@@ -3,16 +3,16 @@
 Below are some screenshots of the **Flutter HTTP** application:
 
 ### Home Screen
-![Home Screen](Screenshots/landingPage.png)
+![Home Screen](screenshots/landingPage.png)
 
 ### Add Task Screen
-![Add Task](Screenshots/addingTask.png)
+![Add Task](screenshots/addingTask.png)
 
 ### Compeleted Task Tag
-![Compeleted Task Tag](Screenshots/completedTaskTag.png)
+![Compeleted Task Tag](screenshots/completedTaskTag.png)
 
 ### New Task Page
-![New Task](Screenshots/newTaskAdded.png)
+![New Task](screenshots/newTaskAdded.png)
 
 ### Not Done Tag
-![Not Done](Screenshots/notDoneTag.png)
+![Not Done](screenshots/notDoneTag.png)
